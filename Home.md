@@ -9,3 +9,4 @@ This will be broken down into two parts.
 ### [Friend Page](https://github.com/KiwiLemons/Adventure-Logger/wiki/Friend-Page)
 
 ## **B) Technical Documentation**
+### [User Story Documentation](https://github.com/KiwiLemons/Adventure-Logger/wiki/User-Story-Documentation)
