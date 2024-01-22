@@ -1,1 +1,0 @@
-Welcome to the User Facing Documentation! This is going to breakdown how to use our application and a rundown of how each feature works!
