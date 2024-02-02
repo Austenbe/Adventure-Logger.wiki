@@ -11,5 +11,5 @@ This will be broken down into two parts.
 ### [Settings Page](https://github.com/KiwiLemons/Adventure-Logger/wiki/Settings)
 
 ## **B) Technical Documentation**
-### [Maps Technical Documentation] (https://github.com/KiwiLemons/Adventure-Logger/wiki/Maps-Technical-Documentation)
+### [Maps Technical Documentation](https://github.com/KiwiLemons/Adventure-Logger/wiki/Maps-Technical-Documentation)
 ### [User Story Documentation](https://github.com/KiwiLemons/Adventure-Logger/wiki/User-Story-Documentation)
