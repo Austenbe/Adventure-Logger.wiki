@@ -5,9 +5,10 @@ This will be broken down into two parts.
 
 ## **A) User Facing Documentation**
 ### [Log-In Page](https://github.com/KiwiLemons/Adventure-Logger/wiki/Log%E2%80%90In-Page)
-### [Map Page](https://github.com/KiwiLemons/Adventure-Logger/wiki/Map-Page)
+### [Routes Page](https://github.com/KiwiLemons/Adventure-Logger/wiki/Map-Page)
 ### [Friend Page](https://github.com/KiwiLemons/Adventure-Logger/wiki/Friend-Page)
-### [Settings Page]
+### [Map Page](https://github.com/KiwiLemons/Adventure-Logger/wiki/Map-Page)
+### [Settings Page](https://github.com/KiwiLemons/Adventure-Logger/wiki/Settings)
 
 ## **B) Technical Documentation**
 ### [User Story Documentation](https://github.com/KiwiLemons/Adventure-Logger/wiki/User-Story-Documentation)
