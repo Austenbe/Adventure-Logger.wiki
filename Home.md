@@ -7,6 +7,7 @@ This will be broken down into two parts.
 ### [Log-In Page](https://github.com/KiwiLemons/Adventure-Logger/wiki/Log%E2%80%90In-Page)
 ### [Map Page](https://github.com/KiwiLemons/Adventure-Logger/wiki/Map-Page)
 ### [Friend Page](https://github.com/KiwiLemons/Adventure-Logger/wiki/Friend-Page)
+### [Settings Page]
 
 ## **B) Technical Documentation**
 ### [User Story Documentation](https://github.com/KiwiLemons/Adventure-Logger/wiki/User-Story-Documentation)
